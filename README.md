@@ -1,7 +1,7 @@
 ## Hola, I'm Juan Luna 👋
 
-### 🔭 I’m currently working on Konecta SA
-### 🌱 I’m currently learning React Native and C#
+### 🔭 I’m currently working on FINCLARO
+### 🌱 I’m currently learning AI and VIDEOGAMES
 ### 👯 I’m looking to collaborate on freelancer projects
 ### 🤔 I’m looking for help with DevOps fundaments
 ### 💬 Ask me about React and Angular
