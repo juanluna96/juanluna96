@@ -10,6 +10,4 @@
 ### ⚡ Fun fact: You can always find me near a laptop
 <br>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juanluna96&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515" />
-</p>
+[![Juan Luna's GitHub stats](https://github-stats-extended.vercel.app/api?username=juanluna96)](https://github.com/stats-organization/github-stats-extended)
